@@ -1,0 +1,10 @@
+builtins.exec 24
+builtins.exec;<module> 24
+builtins.exec;<module>;main 133
+builtins.exec;<module>;main;build_text 33243
+builtins.exec;<module>;main;builtins.len 9
+builtins.exec;<module>;main;builtins.print 525
+builtins.exec;<module>;main;count_primes 9
+builtins.exec;<module>;main;count_primes;builtins.sum 1591
+builtins.exec;<module>;main;count_primes;builtins.sum;<genexpr> 16870
+builtins.exec;<module>;main;count_primes;builtins.sum;<genexpr>;is_prime 23448
